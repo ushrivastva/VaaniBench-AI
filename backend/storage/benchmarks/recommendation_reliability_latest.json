@@ -1,0 +1,214 @@
+[
+  {
+    "baseline_model": "bulbul:v4-pro",
+    "candidate_model": "bulbul:v4-flash",
+    "language_code": "bn-IN",
+    "evidence_level": "moderate",
+    "paired_test_count": 18,
+    "metrics": {
+      "wer": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 18,
+        "paired_observations": 18,
+        "win_rate": null,
+        "mean_baseline": 6.6667,
+        "mean_candidate": 6.6667,
+        "mean_difference": 0.0,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      },
+      "cer": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 18,
+        "paired_observations": 18,
+        "win_rate": null,
+        "mean_baseline": 0.0,
+        "mean_candidate": 0.0,
+        "mean_difference": 0.0,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      }
+    },
+    "candidate_stability": {
+      "wer": {
+        "count": 18,
+        "mean": 6.6667,
+        "median": 0.0,
+        "std_dev": 15.3393,
+        "min": 0.0,
+        "max": 40.0,
+        "coefficient_of_variation": 230.09
+      },
+      "cer": {
+        "count": 18,
+        "mean": 0.0,
+        "median": 0.0,
+        "std_dev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "coefficient_of_variation": null
+      }
+    }
+  },
+  {
+    "baseline_model": "bulbul:v4-pro",
+    "candidate_model": "bulbul:v4-flash",
+    "language_code": "en-IN",
+    "evidence_level": "moderate",
+    "paired_test_count": 18,
+    "metrics": {
+      "wer": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 18,
+        "paired_observations": 18,
+        "win_rate": null,
+        "mean_baseline": 6.6667,
+        "mean_candidate": 6.6667,
+        "mean_difference": 0.0,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      },
+      "cer": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 18,
+        "paired_observations": 18,
+        "win_rate": null,
+        "mean_baseline": 0.6417,
+        "mean_candidate": 0.6417,
+        "mean_difference": 0.0,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      }
+    },
+    "candidate_stability": {
+      "wer": {
+        "count": 18,
+        "mean": 6.6667,
+        "median": 0.0,
+        "std_dev": 15.3393,
+        "min": 0.0,
+        "max": 40.0,
+        "coefficient_of_variation": 230.09
+      },
+      "cer": {
+        "count": 18,
+        "mean": 0.6417,
+        "median": 0.0,
+        "std_dev": 1.4764,
+        "min": 0.0,
+        "max": 3.85,
+        "coefficient_of_variation": 230.09
+      }
+    }
+  },
+  {
+    "baseline_model": "bulbul:v4-pro",
+    "candidate_model": "bulbul:v4-flash",
+    "language_code": "hi-IN",
+    "evidence_level": "moderate",
+    "paired_test_count": 18,
+    "metrics": {
+      "wer": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 18,
+        "paired_observations": 18,
+        "win_rate": null,
+        "mean_baseline": 4.7617,
+        "mean_candidate": 4.7617,
+        "mean_difference": 0.0,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      },
+      "cer": {
+        "wins": 1,
+        "losses": 0,
+        "ties": 17,
+        "paired_observations": 18,
+        "win_rate": 100.0,
+        "mean_baseline": 0.2778,
+        "mean_candidate": 0.0,
+        "mean_difference": -0.2778,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      }
+    },
+    "candidate_stability": {
+      "wer": {
+        "count": 18,
+        "mean": 4.7617,
+        "median": 0.0,
+        "std_dev": 10.9561,
+        "min": 0.0,
+        "max": 28.57,
+        "coefficient_of_variation": 230.09
+      },
+      "cer": {
+        "count": 18,
+        "mean": 0.0,
+        "median": 0.0,
+        "std_dev": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "coefficient_of_variation": null
+      }
+    }
+  },
+  {
+    "baseline_model": "bulbul:v4-pro",
+    "candidate_model": "bulbul:v4-flash",
+    "language_code": "ta-IN",
+    "evidence_level": "moderate",
+    "paired_test_count": 18,
+    "metrics": {
+      "wer": {
+        "wins": 1,
+        "losses": 2,
+        "ties": 15,
+        "paired_observations": 18,
+        "win_rate": 33.33,
+        "mean_baseline": 3.175,
+        "mean_candidate": 6.8261,
+        "mean_difference": 3.6511,
+        "repeatability": 100.0,
+        "repeatability_test_cases": 1
+      },
+      "cer": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 17,
+        "paired_observations": 18,
+        "win_rate": 0.0,
+        "mean_baseline": 0.3267,
+        "mean_candidate": 0.49,
+        "mean_difference": 0.1633,
+        "repeatability": null,
+        "repeatability_test_cases": 0
+      }
+    },
+    "candidate_stability": {
+      "wer": {
+        "count": 18,
+        "mean": 6.8261,
+        "median": 0.0,
+        "std_dev": 13.2263,
+        "min": 0.0,
+        "max": 40.0,
+        "coefficient_of_variation": 193.76
+      },
+      "cer": {
+        "count": 18,
+        "mean": 0.49,
+        "median": 0.0,
+        "std_dev": 1.1274,
+        "min": 0.0,
+        "max": 2.94,
+        "coefficient_of_variation": 230.09
+      }
+    }
+  }
+]

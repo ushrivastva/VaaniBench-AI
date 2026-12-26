@@ -1,0 +1,474 @@
+{
+  "language_reports": [
+    {
+      "model": "bulbul:v4-pro",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "bn-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 6.6667,
+          "median": 0.0,
+          "std_dev": 15.3393,
+          "min": 0.0,
+          "max": 40.0,
+          "p95": 40.0
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.0,
+          "median": 0.0,
+          "std_dev": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.8419,
+          "median": 0.7975,
+          "std_dev": 0.2043,
+          "min": 0.627,
+          "max": 1.494,
+          "p95": 1.036
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3482,
+          "median": 0.3595,
+          "std_dev": 0.0646,
+          "min": 0.246,
+          "max": 0.494,
+          "p95": 0.437
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-pro",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "en-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 6.6667,
+          "median": 0.0,
+          "std_dev": 15.3393,
+          "min": 0.0,
+          "max": 40.0,
+          "p95": 40.0
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.6417,
+          "median": 0.0,
+          "std_dev": 1.4764,
+          "min": 0.0,
+          "max": 3.85,
+          "p95": 3.85
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.8983,
+          "median": 0.762,
+          "std_dev": 0.348,
+          "min": 0.591,
+          "max": 2.025,
+          "p95": 1.302
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3283,
+          "median": 0.3015,
+          "std_dev": 0.0688,
+          "min": 0.225,
+          "max": 0.448,
+          "p95": 0.436
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-pro",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "hi-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 4.7617,
+          "median": 0.0,
+          "std_dev": 10.9561,
+          "min": 0.0,
+          "max": 28.57,
+          "p95": 28.57
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.2778,
+          "median": 0.0,
+          "std_dev": 1.1785,
+          "min": 0.0,
+          "max": 5.0,
+          "p95": 0.0
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.9349,
+          "median": 0.9025,
+          "std_dev": 0.1952,
+          "min": 0.622,
+          "max": 1.246,
+          "p95": 1.211
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3926,
+          "median": 0.3915,
+          "std_dev": 0.087,
+          "min": 0.261,
+          "max": 0.641,
+          "p95": 0.487
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-pro",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "ta-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 3.175,
+          "median": 0.0,
+          "std_dev": 7.8336,
+          "min": 0.0,
+          "max": 28.57,
+          "p95": 14.29
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.3267,
+          "median": 0.0,
+          "std_dev": 0.9507,
+          "min": 0.0,
+          "max": 2.94,
+          "p95": 2.94
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.7942,
+          "median": 0.766,
+          "std_dev": 0.1622,
+          "min": 0.575,
+          "max": 1.168,
+          "p95": 1.027
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3679,
+          "median": 0.3415,
+          "std_dev": 0.0986,
+          "min": 0.239,
+          "max": 0.614,
+          "p95": 0.487
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-flash",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "bn-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 6.6667,
+          "median": 0.0,
+          "std_dev": 15.3393,
+          "min": 0.0,
+          "max": 40.0,
+          "p95": 40.0
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.0,
+          "median": 0.0,
+          "std_dev": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.6532,
+          "median": 0.628,
+          "std_dev": 0.1278,
+          "min": 0.451,
+          "max": 0.92,
+          "p95": 0.867
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3429,
+          "median": 0.3295,
+          "std_dev": 0.0771,
+          "min": 0.231,
+          "max": 0.514,
+          "p95": 0.453
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-flash",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "en-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 6.6667,
+          "median": 0.0,
+          "std_dev": 15.3393,
+          "min": 0.0,
+          "max": 40.0,
+          "p95": 40.0
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.6417,
+          "median": 0.0,
+          "std_dev": 1.4764,
+          "min": 0.0,
+          "max": 3.85,
+          "p95": 3.85
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.6571,
+          "median": 0.5805,
+          "std_dev": 0.1988,
+          "min": 0.415,
+          "max": 0.973,
+          "p95": 0.951
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3459,
+          "median": 0.346,
+          "std_dev": 0.0739,
+          "min": 0.214,
+          "max": 0.506,
+          "p95": 0.48
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-flash",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "hi-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 4.7617,
+          "median": 0.0,
+          "std_dev": 10.9561,
+          "min": 0.0,
+          "max": 28.57,
+          "p95": 28.57
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.0,
+          "median": 0.0,
+          "std_dev": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.6546,
+          "median": 0.632,
+          "std_dev": 0.1876,
+          "min": 0.422,
+          "max": 1.096,
+          "p95": 0.938
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3354,
+          "median": 0.3055,
+          "std_dev": 0.094,
+          "min": 0.205,
+          "max": 0.53,
+          "p95": 0.522
+        }
+      }
+    },
+    {
+      "model": "bulbul:v4-flash",
+      "speaker": "shubh_enhi_ads",
+      "language_code": "ta-IN",
+      "metrics": {
+        "wer": {
+          "count": 18,
+          "mean": 6.8261,
+          "median": 0.0,
+          "std_dev": 13.2263,
+          "min": 0.0,
+          "max": 40.0,
+          "p95": 40.0
+        },
+        "cer": {
+          "count": 18,
+          "mean": 0.49,
+          "median": 0.0,
+          "std_dev": 1.1274,
+          "min": 0.0,
+          "max": 2.94,
+          "p95": 2.94
+        },
+        "tts_latency": {
+          "count": 18,
+          "mean": 0.6408,
+          "median": 0.592,
+          "std_dev": 0.2071,
+          "min": 0.418,
+          "max": 1.224,
+          "p95": 1.079
+        },
+        "asr_latency": {
+          "count": 18,
+          "mean": 0.3453,
+          "median": 0.3475,
+          "std_dev": 0.0895,
+          "min": 0.199,
+          "max": 0.555,
+          "p95": 0.508
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline_model": "bulbul:v4-pro",
+      "candidate_model": "bulbul:v4-flash",
+      "language_code": "bn-IN",
+      "metrics": {
+        "wer": {
+          "baseline_mean": 6.6667,
+          "candidate_mean": 6.6667,
+          "improvement_percentage": 0.0,
+          "paired_observations": 18
+        },
+        "cer": {
+          "baseline_mean": 0.0,
+          "candidate_mean": 0.0,
+          "improvement_percentage": null,
+          "paired_observations": 18
+        },
+        "tts_latency_seconds": {
+          "baseline_mean": 0.8419,
+          "candidate_mean": 0.6532,
+          "improvement_percentage": 22.42,
+          "paired_observations": 18
+        },
+        "asr_latency_seconds": {
+          "baseline_mean": 0.3482,
+          "candidate_mean": 0.3429,
+          "improvement_percentage": 1.53,
+          "paired_observations": 18
+        }
+      }
+    },
+    {
+      "baseline_model": "bulbul:v4-pro",
+      "candidate_model": "bulbul:v4-flash",
+      "language_code": "en-IN",
+      "metrics": {
+        "wer": {
+          "baseline_mean": 6.6667,
+          "candidate_mean": 6.6667,
+          "improvement_percentage": 0.0,
+          "paired_observations": 18
+        },
+        "cer": {
+          "baseline_mean": 0.6417,
+          "candidate_mean": 0.6417,
+          "improvement_percentage": 0.0,
+          "paired_observations": 18
+        },
+        "tts_latency_seconds": {
+          "baseline_mean": 0.8983,
+          "candidate_mean": 0.6571,
+          "improvement_percentage": 26.85,
+          "paired_observations": 18
+        },
+        "asr_latency_seconds": {
+          "baseline_mean": 0.3283,
+          "candidate_mean": 0.3459,
+          "improvement_percentage": -5.36,
+          "paired_observations": 18
+        }
+      }
+    },
+    {
+      "baseline_model": "bulbul:v4-pro",
+      "candidate_model": "bulbul:v4-flash",
+      "language_code": "hi-IN",
+      "metrics": {
+        "wer": {
+          "baseline_mean": 4.7617,
+          "candidate_mean": 4.7617,
+          "improvement_percentage": 0.0,
+          "paired_observations": 18
+        },
+        "cer": {
+          "baseline_mean": 0.2778,
+          "candidate_mean": 0.0,
+          "improvement_percentage": 100.0,
+          "paired_observations": 18
+        },
+        "tts_latency_seconds": {
+          "baseline_mean": 0.9349,
+          "candidate_mean": 0.6546,
+          "improvement_percentage": 29.99,
+          "paired_observations": 18
+        },
+        "asr_latency_seconds": {
+          "baseline_mean": 0.3926,
+          "candidate_mean": 0.3354,
+          "improvement_percentage": 14.57,
+          "paired_observations": 18
+        }
+      }
+    },
+    {
+      "baseline_model": "bulbul:v4-pro",
+      "candidate_model": "bulbul:v4-flash",
+      "language_code": "ta-IN",
+      "metrics": {
+        "wer": {
+          "baseline_mean": 3.175,
+          "candidate_mean": 6.8261,
+          "improvement_percentage": -115.0,
+          "paired_observations": 18
+        },
+        "cer": {
+          "baseline_mean": 0.3267,
+          "candidate_mean": 0.49,
+          "improvement_percentage": -50.0,
+          "paired_observations": 18
+        },
+        "tts_latency_seconds": {
+          "baseline_mean": 0.7942,
+          "candidate_mean": 0.6408,
+          "improvement_percentage": 19.31,
+          "paired_observations": 18
+        },
+        "asr_latency_seconds": {
+          "baseline_mean": 0.3679,
+          "candidate_mean": 0.3453,
+          "improvement_percentage": 6.15,
+          "paired_observations": 18
+        }
+      }
+    }
+  ]
+}

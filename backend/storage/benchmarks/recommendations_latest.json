@@ -1,0 +1,760 @@
+{
+  "experiment": "v4_pro_vs_v4_flash_multilingual",
+  "benchmark_source": "v4_pro_vs_v4_flash_multilingual_latest.json",
+  "statistical_source": "statistical_validation_latest.json",
+  "multiple_testing_correction": "Holm-Bonferroni",
+  "recommendations": [
+    {
+      "language_code": "hi-IN",
+      "status": "success",
+      "performance_winner": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 1.1548,
+          "cer": 0.4598,
+          "tts_latency": 0.729,
+          "asr_latency": 0.33665
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "recommendation": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 1.1548,
+          "cer": 0.4598,
+          "tts_latency": 0.729,
+          "asr_latency": 0.33665
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "ranking": [
+        {
+          "model": "bulbul:v4-pro",
+          "speaker": "shubh_enhi_ads",
+          "score": 70.0,
+          "metrics": {
+            "wer": 1.1548,
+            "cer": 0.4598,
+            "tts_latency": 0.729,
+            "asr_latency": 0.33665
+          },
+          "threshold_failures": [],
+          "eligible": true
+        },
+        {
+          "model": "bulbul:v4-flash",
+          "speaker": "shubh_enhi_ads",
+          "score": 60.0,
+          "metrics": {
+            "wer": 1.3452666666666666,
+            "cer": 0.4598,
+            "tts_latency": 0.5005,
+            "asr_latency": 0.31989999999999996
+          },
+          "threshold_failures": [],
+          "eligible": true
+        }
+      ],
+      "weights": {
+        "wer": 0.4,
+        "cer": 0.3,
+        "tts_latency": 0.2,
+        "asr_latency": 0.1
+      },
+      "thresholds": {},
+      "statistical_evidence": {
+        "wer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.1905,
+          "raw_p_value": 0.31731050786291415,
+          "adjusted_p_value": 1.0,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.0,
+            "upper": 0.5714,
+            "confidence_level": 0.95
+          },
+          "effect_size": 1.0,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "cer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "no_observed_direction",
+          "mean_difference": 0.0,
+          "raw_p_value": 1.0,
+          "adjusted_p_value": 1.0,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.0,
+          "effect_interpretation": "no_observed_difference",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "tts_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.2332,
+          "raw_p_value": 7.553512643873762e-10,
+          "adjusted_p_value": 1e-08,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.2552,
+            "upper": -0.213,
+            "confidence_level": 0.95
+          },
+          "effect_size": -1.0,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "asr_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.0208,
+          "raw_p_value": 0.060701401498306495,
+          "adjusted_p_value": 0.54631261,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": -0.0411,
+            "upper": -0.0014,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.3051,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        }
+      },
+      "statistical_summary": {
+        "metrics_tested": 4,
+        "significant_metrics": [
+          "tts_latency"
+        ],
+        "significant_count": 1,
+        "correction": "Holm-Bonferroni",
+        "alpha": 0.05
+      },
+      "reasons": [
+        {
+          "metric": "wer",
+          "best_value": 1.1548,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "cer",
+          "best_value": 0.4598,
+          "best_models": [
+            "bulbul:v4-pro",
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "tts_latency",
+          "best_value": 0.5005,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "asr_latency",
+          "best_value": 0.31989999999999996,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        }
+      ],
+      "score_explanation": "Relative weighted performance score. WER contributes 40%, CER 30%, TTS latency 20%, and ASR latency 10%. WER/CER use means; latency uses medians. Statistical evidence is reported separately and does not automatically change the ranking."
+    },
+    {
+      "language_code": "ta-IN",
+      "status": "success",
+      "performance_winner": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 5.878933333333333,
+          "cer": 1.0872,
+          "tts_latency": 0.649,
+          "asr_latency": 0.32994999999999997
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "recommendation": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 5.878933333333333,
+          "cer": 1.0872,
+          "tts_latency": 0.649,
+          "asr_latency": 0.32994999999999997
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "ranking": [
+        {
+          "model": "bulbul:v4-pro",
+          "speaker": "shubh_enhi_ads",
+          "score": 70.0,
+          "metrics": {
+            "wer": 5.878933333333333,
+            "cer": 1.0872,
+            "tts_latency": 0.649,
+            "asr_latency": 0.32994999999999997
+          },
+          "threshold_failures": [],
+          "eligible": true
+        },
+        {
+          "model": "bulbul:v4-flash",
+          "speaker": "shubh_enhi_ads",
+          "score": 30.0,
+          "metrics": {
+            "wer": 7.6146,
+            "cer": 1.4696666666666667,
+            "tts_latency": 0.4865,
+            "asr_latency": 0.31010000000000004
+          },
+          "threshold_failures": [],
+          "eligible": true
+        }
+      ],
+      "weights": {
+        "wer": 0.4,
+        "cer": 0.3,
+        "tts_latency": 0.2,
+        "asr_latency": 0.1
+      },
+      "thresholds": {},
+      "statistical_evidence": {
+        "wer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 1.7357,
+          "raw_p_value": 0.0730973405466429,
+          "adjusted_p_value": 0.58477872,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": -0.0476,
+            "upper": 3.6094,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.5429,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "cer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.3825,
+          "raw_p_value": 0.01343541568384909,
+          "adjusted_p_value": 0.13435416,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.1109,
+            "upper": 0.7157,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.8077,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "tts_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.1711,
+          "raw_p_value": 5.310079487230723e-09,
+          "adjusted_p_value": 8e-08,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.2018,
+            "upper": -0.1362,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.8525,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "asr_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.0279,
+          "raw_p_value": 0.0002221471786454621,
+          "adjusted_p_value": 0.00244362,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.0421,
+            "upper": -0.0132,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.6,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        }
+      },
+      "statistical_summary": {
+        "metrics_tested": 4,
+        "significant_metrics": [
+          "tts_latency",
+          "asr_latency"
+        ],
+        "significant_count": 2,
+        "correction": "Holm-Bonferroni",
+        "alpha": 0.05
+      },
+      "reasons": [
+        {
+          "metric": "wer",
+          "best_value": 5.878933333333333,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "cer",
+          "best_value": 1.0872,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "tts_latency",
+          "best_value": 0.4865,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "asr_latency",
+          "best_value": 0.31010000000000004,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        }
+      ],
+      "score_explanation": "Relative weighted performance score. WER contributes 40%, CER 30%, TTS latency 20%, and ASR latency 10%. WER/CER use means; latency uses medians. Statistical evidence is reported separately and does not automatically change the ranking."
+    },
+    {
+      "language_code": "bn-IN",
+      "status": "success",
+      "performance_winner": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 1.451,
+          "cer": 0.37273333333333336,
+          "tts_latency": 0.658,
+          "asr_latency": 0.32755
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "recommendation": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 70.0,
+        "metrics": {
+          "wer": 1.451,
+          "cer": 0.37273333333333336,
+          "tts_latency": 0.658,
+          "asr_latency": 0.32755
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "ranking": [
+        {
+          "model": "bulbul:v4-pro",
+          "speaker": "shubh_enhi_ads",
+          "score": 70.0,
+          "metrics": {
+            "wer": 1.451,
+            "cer": 0.37273333333333336,
+            "tts_latency": 0.658,
+            "asr_latency": 0.32755
+          },
+          "threshold_failures": [],
+          "eligible": true
+        },
+        {
+          "model": "bulbul:v4-flash",
+          "speaker": "shubh_enhi_ads",
+          "score": 30.0,
+          "metrics": {
+            "wer": 2.1452,
+            "cer": 0.6722666666666667,
+            "tts_latency": 0.487,
+            "asr_latency": 0.2919
+          },
+          "threshold_failures": [],
+          "eligible": true
+        }
+      ],
+      "weights": {
+        "wer": 0.4,
+        "cer": 0.3,
+        "tts_latency": 0.2,
+        "asr_latency": 0.1
+      },
+      "thresholds": {},
+      "statistical_evidence": {
+        "wer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.6942,
+          "raw_p_value": 0.07961580146011343,
+          "adjusted_p_value": 0.58477872,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.0001,
+            "upper": 1.5388,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.8667,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "cer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.2995,
+          "raw_p_value": 0.14412703481601533,
+          "adjusted_p_value": 0.86476221,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": -0.0202,
+            "upper": 0.8056,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.8,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "tts_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.1847,
+          "raw_p_value": 8.500841019552914e-09,
+          "adjusted_p_value": 1.2e-07,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.2248,
+            "upper": -0.15,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.9357,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "asr_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.0384,
+          "raw_p_value": 2.3558372604057882e-05,
+          "adjusted_p_value": 0.0002827,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.054,
+            "upper": -0.023,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.6871,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        }
+      },
+      "statistical_summary": {
+        "metrics_tested": 4,
+        "significant_metrics": [
+          "tts_latency",
+          "asr_latency"
+        ],
+        "significant_count": 2,
+        "correction": "Holm-Bonferroni",
+        "alpha": 0.05
+      },
+      "reasons": [
+        {
+          "metric": "wer",
+          "best_value": 1.451,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "cer",
+          "best_value": 0.37273333333333336,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "tts_latency",
+          "best_value": 0.487,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "asr_latency",
+          "best_value": 0.2919,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        }
+      ],
+      "score_explanation": "Relative weighted performance score. WER contributes 40%, CER 30%, TTS latency 20%, and ASR latency 10%. WER/CER use means; latency uses medians. Statistical evidence is reported separately and does not automatically change the ranking."
+    },
+    {
+      "language_code": "en-IN",
+      "status": "success",
+      "performance_winner": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 80.0,
+        "metrics": {
+          "wer": 1.7246666666666666,
+          "cer": 0.5866666666666667,
+          "tts_latency": 0.6705000000000001,
+          "asr_latency": 0.30784999999999996
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "recommendation": {
+        "model": "bulbul:v4-pro",
+        "speaker": "shubh_enhi_ads",
+        "score": 80.0,
+        "metrics": {
+          "wer": 1.7246666666666666,
+          "cer": 0.5866666666666667,
+          "tts_latency": 0.6705000000000001,
+          "asr_latency": 0.30784999999999996
+        },
+        "threshold_failures": [],
+        "eligible": true
+      },
+      "ranking": [
+        {
+          "model": "bulbul:v4-pro",
+          "speaker": "shubh_enhi_ads",
+          "score": 80.0,
+          "metrics": {
+            "wer": 1.7246666666666666,
+            "cer": 0.5866666666666667,
+            "tts_latency": 0.6705000000000001,
+            "asr_latency": 0.30784999999999996
+          },
+          "threshold_failures": [],
+          "eligible": true
+        },
+        {
+          "model": "bulbul:v4-flash",
+          "speaker": "shubh_enhi_ads",
+          "score": 50.0,
+          "metrics": {
+            "wer": 1.8913333333333333,
+            "cer": 0.5866666666666667,
+            "tts_latency": 0.482,
+            "asr_latency": 0.3115
+          },
+          "threshold_failures": [],
+          "eligible": true
+        }
+      ],
+      "weights": {
+        "wer": 0.4,
+        "cer": 0.3,
+        "tts_latency": 0.2,
+        "asr_latency": 0.1
+      },
+      "thresholds": {},
+      "statistical_evidence": {
+        "wer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.1667,
+          "raw_p_value": 0.31731050786291415,
+          "adjusted_p_value": 1.0,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "confidence_level": 0.95
+          },
+          "effect_size": 1.0,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "cer": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "no_observed_direction",
+          "mean_difference": 0.0,
+          "raw_p_value": 1.0,
+          "adjusted_p_value": 1.0,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.0,
+          "effect_interpretation": "no_observed_difference",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "tts_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "significant_difference",
+          "direction": "favors_candidate",
+          "mean_difference": -0.1572,
+          "raw_p_value": 9.364108866094512e-07,
+          "adjusted_p_value": 1.217e-05,
+          "alpha": 0.05,
+          "significant_after_correction": true,
+          "confidence_interval": {
+            "lower": -0.2003,
+            "upper": -0.1115,
+            "confidence_level": 0.95
+          },
+          "effect_size": -0.7443,
+          "effect_interpretation": "negative favors candidate",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        },
+        "asr_latency": {
+          "baseline_model": "bulbul:v4-pro",
+          "candidate_model": "bulbul:v4-flash",
+          "status": "no_significant_difference",
+          "direction": "favors_baseline",
+          "mean_difference": 0.0031,
+          "raw_p_value": 0.8280524572711698,
+          "adjusted_p_value": 1.0,
+          "alpha": 0.05,
+          "significant_after_correction": false,
+          "confidence_interval": {
+            "lower": -0.009,
+            "upper": 0.0164,
+            "confidence_level": 0.95
+          },
+          "effect_size": 0.0353,
+          "effect_interpretation": "positive favors baseline",
+          "unique_sentences": 50,
+          "paired_observations": 150
+        }
+      },
+      "statistical_summary": {
+        "metrics_tested": 4,
+        "significant_metrics": [
+          "tts_latency"
+        ],
+        "significant_count": 1,
+        "correction": "Holm-Bonferroni",
+        "alpha": 0.05
+      },
+      "reasons": [
+        {
+          "metric": "wer",
+          "best_value": 1.7246666666666666,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        },
+        {
+          "metric": "cer",
+          "best_value": 0.5866666666666667,
+          "best_models": [
+            "bulbul:v4-pro",
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "tts_latency",
+          "best_value": 0.482,
+          "best_models": [
+            "bulbul:v4-flash"
+          ]
+        },
+        {
+          "metric": "asr_latency",
+          "best_value": 0.30784999999999996,
+          "best_models": [
+            "bulbul:v4-pro"
+          ]
+        }
+      ],
+      "score_explanation": "Relative weighted performance score. WER contributes 40%, CER 30%, TTS latency 20%, and ASR latency 10%. WER/CER use means; latency uses medians. Statistical evidence is reported separately and does not automatically change the ranking."
+    }
+  ]
+}
