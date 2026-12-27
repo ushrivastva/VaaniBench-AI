@@ -7,7 +7,11 @@ def normalize_text(text: str) -> str:
     text = unicodedata.normalize("NFC", text)
     text = text.casefold()
 
-    text = re.sub(r"[^\w\s]", "", text)  # ---> It's remove punctuation
+    # Keep letters, marks (matras, virama) and numbers. \w drops Indic marks.
+    text = "".join(
+        c for c in text
+        if c.isspace() or unicodedata.category(c)[0] in "LMN"
+    )
 
     text = re.sub(r"\s+", " ", text).strip()  # ---> It normalize whitespace
 

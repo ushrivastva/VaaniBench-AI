@@ -1,0 +1,145 @@
+
+@import "tailwindcss";
+
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #FAF9F5;
+  --surface: #FFFDF9;
+  --text: #292722;
+  --muted: #777168;
+  --border: #E9E5DD;
+  --accent: #C87555;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #171717;
+  --surface: #222222;
+  --text: #F0EEE8;
+  --muted: #B0AAA0;
+  --border: #393939;
+  --accent: #D99070;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* LIGHT */
+[data-theme="light"] {
+  color-scheme: light;
+  --page: #FAF9F5;
+  --surface: #FFFDF9;
+  --text: #292722;
+  --secondary: #777168;
+  --muted: #938C81;
+  --border: #E9E5DD;
+  --soft-border: #ECE8E0;
+  --grid: #EAE5DC;
+  --accent: #C87555;
+}
+
+/* DARK */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #211F1C;
+  --surface: #292723;
+  --text: #F5F1E9;
+  --secondary: #C2BBB0;
+  --muted: #AAA398;
+  --border: #45413B;
+  --soft-border: #393630;
+  --grid: #514C44;
+  --accent: #D58A69;
+}
+
+/* Main backgrounds */
+[data-theme] {
+  background-color: var(--page) !important;
+  color: var(--text) !important;
+}
+
+[data-theme] header {
+  background-color: var(--page) !important;
+  border-color: var(--border) !important;
+}
+
+[data-theme] main,
+[data-theme] section,
+[data-theme] footer {
+  color: var(--text);
+}
+
+/* Text */
+[data-theme] [class*="text-[#292722]"] {
+  color: var(--text) !important;
+}
+
+[data-theme] [class*="text-[#777168]"],
+[data-theme] [class*="text-[#716C63]"] {
+  color: var(--secondary) !important;
+}
+
+[data-theme] [class*="text-[#938C81]"],
+[data-theme] [class*="text-[#898277]"],
+[data-theme] [class*="text-[#827B71]"],
+[data-theme] [class*="text-[#918B81]"],
+[data-theme] [class*="text-[#A19A8F]"] {
+  color: var(--muted) !important;
+}
+
+/* Borders */
+[data-theme] [class*="border-[#E9E5DD]"],
+[data-theme] [class*="border-[#E4DED4]"],
+[data-theme] [class*="border-[#E7E3DB]"],
+[data-theme] [class*="border-[#E5E0D7]"],
+[data-theme] [class*="border-[#ECE8E0]"] {
+  border-color: var(--border) !important;
+}
+
+/* Charts and tables */
+[data-theme] table {
+  color: var(--text);
+}
+
+[data-theme] th {
+  color: var(--muted);
+}
+
+[data-theme] td {
+  color: var(--secondary);
+}
+
+[data-theme] select {
+  color: var(--text);
+  background-color: var(--surface);
+  border-color: var(--border);
+}
+
+[data-theme] select option {
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+/* Theme transitions */
+[data-theme],
+[data-theme] * {
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
